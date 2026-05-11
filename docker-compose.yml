@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  company-embedding-service:
+    build: .
+    container_name: company-embedding-service
+    ports:
+      - "8000:8000"
+    environment:
+      EMBEDDING_MODEL_NAME: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
